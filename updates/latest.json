@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
-  "build": 20100,
-  "publishedAt": "2026-11-16",
+  "version": "2.1.1",
+  "build": 20101,
+  "publishedAt": "2026-12-11",
   "minimumSystemVersion": "13.0",
-  "notes": "- Widgets: dragging no longer snaps back on the clock refresh; bundle Quicksand + Michroma (OFL) so Mond widgets get their fonts\n- release 2.0.0\n- write widgets into old configs\n- fixed readme\n- widgets, mond style\n- release 1.2.0\n- basic wallpapers, drawn built-ins removed\n- release 1.1.0\n- replace the system wallpaper too\n- release 1.0.1\n- updater, tutorial, seed built-ins once\n- release 1.0.0\n- universal build without xcode\n- installer note",
-  "downloadURL": "https://github.com/mannnnnnnngo/MangoWallpapers/releases/download/v2.1.0/mango-wallpapers-2.1.0.dmg",
-  "sha256": "6f473f3731f14a46372d92947d3c273cfbb65572898efc76d8c6cf8e4b62d2ec",
-  "releasePage": "https://github.com/mannnnnnnngo/MangoWallpapers/releases/tag/v2.1.0"
+  "notes": "Long videos no longer freeze and rush to catch up (App Nap off while playing, no player pokes on every window or desktop change). Loops follow the length of the picture, and a stuck or lost loop restarts by itself. Switching desktops re-checks playback so the wallpaper keeps moving on every desktop.",
+  "downloadURL": "https://github.com/mannnnnnnngo/MangoWallpapers/releases/download/v2.1.1/mango-wallpapers-2.1.1.dmg",
+  "sha256": "d487e6b090e08786e80d129c061fcb361a5f0e808777d961520e7984eb1c16a2",
+  "releasePage": "https://github.com/mannnnnnnngo/MangoWallpapers/releases/tag/v2.1.1"
 }
